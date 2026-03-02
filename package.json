@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@mux/ai": "^0.8.0",
+    "@mux/mux-node": "^12.8.1",
+    "@mux/mux-player-react": "^3.11.5",
+    "lucide-react": "^0.576.0"
+  }
+}
